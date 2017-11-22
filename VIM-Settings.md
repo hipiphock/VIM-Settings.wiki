@@ -1,4 +1,3 @@
-# Customising your VIM!
 ## Made for those who writes code in very hard way.
 
 Before you start, you need to install few plugins.
